@@ -1,0 +1,24 @@
+{
+  "product_type": "BRC",
+  "issuer": "Example Bank",
+  "issuer_rating": "A2/A",
+  "valor": "123456789",
+  "isin": "CH1234567890",
+  "issue_date": "2026-03-01",
+  "maturity_date": "2027-03-01",
+  "denomination_currency": "EUR",
+  "denomination_amount": 1000,
+  "home_currency": "CHF",
+  "coupon_pct": 12.5,
+  "barrier_pct": 55,
+  "barrier_observation": "continuous",
+  "callable": true,
+  "callable_frequency": "quarterly",
+  "settlement": "physical",
+  "languages": ["EN", "DE"],
+  "underlyings": [
+    {"ticker": "NESN.SW", "name": "Nestle",    "initial_fixing": 85.00},
+    {"ticker": "NOVN.SW", "name": "Novartis",  "initial_fixing": 92.50},
+    {"ticker": "ROG.SW",  "name": "Roche",     "initial_fixing": 265.00}
+  ]
+}

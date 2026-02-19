@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+output/
+*.xlsx
+*.pdf
+.DS_Store
+SKILL.md

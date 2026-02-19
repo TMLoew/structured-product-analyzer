@@ -1,0 +1,17 @@
+{
+  "product_type": "KO_Warrant_Call",
+  "issuer": "Example Bank",
+  "valor": "987654321",
+  "denomination_currency": "CHF",
+  "denomination_amount": 100,
+  "home_currency": null,
+  "strike": 85.00,
+  "ko_barrier": 78.00,
+  "expiry": "2026-09-30",
+  "ratio": 0.1,
+  "current_premium": 2.50,
+  "languages": ["EN"],
+  "underlyings": [
+    {"ticker": "NESN.SW", "name": "Nestle"}
+  ]
+}
